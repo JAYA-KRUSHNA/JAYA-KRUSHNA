@@ -287,7 +287,7 @@ Location:   India 🇮🇳
     <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=JAYA-KRUSHNA&repo=portfolio&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" alt="Portfolio"/>
   </a>
 </p>
-<p align="center"><b>Interactive 3D Developer Portfolio</b><br/>Glassmorphism portfolio showcasing all 13 real-world Full-Stack, AWS &amp; AI/ML projects, Infosys Springboard 7.0 internship, architecture modals, and downloadable resume.</p>
+<p align="center"><b>Interactive 3D Developer Portfolio</b><br/>Glassmorphism portfolio showcasing all 13 real-world Full-Stack, AWS &amp; AI/ML projects, Infosys Springboard 7.0 internship, architecture modals, and printable resume.</p>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
